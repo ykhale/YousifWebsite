@@ -1,529 +1,100 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Yousif Khaleel | Software Engineer</title>
-  <meta name="description" content="Yousif Khaleel - Computer Science Graduate and Software Developer specializing in web applications, mobile development, and innovative software solutions.">
-  <link rel="stylesheet" href="./styles.css" />
-  <script src="https://kit.fontawesome.com/c8e4d183c2.js" crossorigin="anonymous"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Yousif Khaleel, Forward Deployed AI Engineer. Work history and recruiting contact.">
+<meta name="theme-color" content="#f7f8fc">
+<meta property="og:title" content="Yousif Khaleel · Forward Deployed AI Engineer">
+<meta property="og:description" content="Work history, a portfolio chatbot, and recruiting contact.">
+<title>Yousif Khaleel · Forward Deployed AI Engineer</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="assistant.mjs"></script>
 </head>
-
 <body>
-  <div class="scroll-progress-container">
-    <div class="scroll-progress-bar"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap topbar">
+    <a href="#main" class="wordmark" aria-label="Yousif Khaleel, home"><img src="mark.svg" alt="" width="36" height="36"><span>Yousif Khaleel</span></a>
+    <nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#ask">Ask about my work</a></nav>
+    <a href="mailto:hireyousifkhaleel@gmail.com" class="button outline">Get in touch</a>
   </div>
-  <section id="about-me">
-    <nav class="nav">
-      <div class="nav__container">
-        <div class="personal__logo">
-          <a href="#" class="logo-link">Yousif Khaleel</a>
-        </div>
-        <ul class="nav__link--list">
-          <li class="nav__link">
-            <a href="#languages" class="nav__link--anchor link__hover-effect link__hover-effect--black">Skills</a>
-          </li>
-          <li class="nav__link">
-            <a href="#experience" class="nav__link--anchor link__hover-effect link__hover-effect--black">Experience</a>
-          </li>
-          <li class="nav__link">
-            <a href="#projects" class="nav__link--anchor link__hover-effect link__hover-effect--black">Projects</a>
-          </li>
-          <li class="nav__link">
-            <a href="#flappy-game" class="nav__link--anchor link__hover-effect link__hover-effect--black">Fun</a>
-          </li>
-          <li class="nav__link">
-            <a href="./assets/Resume.pdf" target="_blank" class="nav__link--anchor nav__link--anchor-primary">Resume</a>
-          </li>
-        </ul>
-        <button class="theme-toggle">
-          <div class="toggle-switch">
-            <div class="toggle-slider"></div>
-          </div>
-        </button>
-      </div>
-    </nav>
+</header>
 
-    <div class="flex flex-1">
-      <div class="about-me__info row">
-        <div class="about-me__info--container">
-          <figure class="about-me__picture--mask">
-            <img src="./assets/me.jpeg" class="about-me__picture" alt="Yousif Khaleel" />
-          </figure>
-          <h1 class="about-me__info--title">
-            Hey! I'm <span class="text--blue">Yousif Khaleel</span>&nbsp;<span class="wave">👋</span>
-          </h1>
-          <p class="about-me__info--para">
-            I'm a <strong class="text--blue">Software Engineer & Computer Science Graduate</strong> with experience across four tech internships including Wintrust Financial, E-fusion Solutions, Ocean Network Express, and Cognizant. I have a passion for creating, building, fixing, and innovating, and I'm probably the biggest nerd you'll ever meet.
-          </p>
-          <div class="about-me__highlights">
-            <div class="highlight">
-              <i class="fas fa-cogs highlight-icon"></i>
-              <span>RPA &amp; Automation</span>
-            </div>
-            <div class="highlight">
-              <i class="fas fa-code highlight-icon"></i>
-              <span>Full-Stack Engineering</span>
-            </div>
-            <div class="highlight">
-              <i class="fas fa-robot highlight-icon"></i>
-              <span>AI / Machine Learning</span>
-            </div>
-          </div>
-          
-          <div class="about-me__cta">
-            <a href="#projects" class="btn btn-primary">View My Work</a>
-            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-          </div>
-        </div>
+<main class="wrap" id="main">
+  <section class="intro-grid" aria-label="Introduction and portfolio chatbot">
+    <div class="intro">
+      <svg class="hero-art" aria-hidden="true" viewBox="0 0 620 220" preserveAspectRatio="xMidYMax slice">
+        <defs>
+          <pattern id="dot-grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".75" fill="#eef1ff" opacity=".5"/></pattern>
+          <linearGradient id="line-fade"><stop stop-color="#c8d7ff" stop-opacity=".04"/><stop offset=".55" stop-color="#c8d7ff" stop-opacity=".56"/><stop offset="1" stop-color="#edf3ff" stop-opacity=".88"/></linearGradient>
+        </defs>
+        <path d="M290 10H620V220H290Z" fill="url(#dot-grid)" opacity=".6"/>
+        <g fill="none" stroke="url(#line-fade)">
+          <path d="M29 258C185 258 287 174 370 136s166-41 262-12"/>
+          <path d="M54 270c141 0 243-65 331-105s164-49 244-27"/>
+          <path d="M89 277c144-10 209-39 303-83s165-53 240-40"/>
+          <path d="M124 279c128-10 199-27 286-56s160-61 219-53"/>
+          <path d="M21 238c134 6 250-84 337-132s166-41 274 3"/>
+          <path d="M9 222c147 6 242-96 338-146s182-33 287 18"/>
+          <path d="M-1 204c149 6 247-108 338-160s188-26 296 34"/>
+          <path d="M-5 183c144 14 243-119 332-167s198-14 310 46"/>
+        </g>
+        <circle cx="466" cy="112" r="5" fill="#fff"/><circle cx="466" cy="112" r="11" fill="none" stroke="#e1edff" opacity=".6"/>
+        <circle cx="343" cy="78" r="3" fill="#e1edff" opacity=".8"/><circle cx="540" cy="151" r="3" fill="#e1edff" opacity=".8"/>
+      </svg>
+      <div class="intro-inner">
+        <div class="identity"><span class="headshot"><img src="headshot.jpg" width="707" height="1536" alt="Yousif Khaleel" fetchpriority="high"></span><p class="label"><span></span> Forward Deployed AI Engineer</p></div>
+        <h1>Yousif<br>Khaleel</h1>
+        <p class="tagline">Client-facing AI engineering,<br class="desktop-break"> from requirements to production.</p>
+        <div class="links"><a class="button white" href="#experience">View experience</a><a class="button ghost" href="https://www.linkedin.com/in/ykhaleel/">LinkedIn</a></div>
       </div>
     </div>
+    <section class="chat" id="ask" aria-labelledby="chat-title">
+      <header class="chat-head"><div class="chat-title"><svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#e8eeff"/><path d="M9 12a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-6l-5 3v-3a3 3 0 0 1-2-3z" stroke="#2348bb" stroke-width="1.6"/><path d="M13 15h8m-8 3h5" stroke="#2348bb" stroke-width="1.6" stroke-linecap="round"/></svg><div><h2 id="chat-title">Ask about my work</h2><p>Portfolio chatbot</p></div></div><button type="button" class="reset" data-reset>Clear</button></header>
+      <div role="log" aria-label="Chat messages" aria-live="polite" aria-relevant="additions" class="transcript" tabindex="0"></div>
+      <div class="chat-controls">
+        <div class="suggestions" aria-label="Suggested questions"><button type="button" data-question="What does he do at Capgemini?">Current role</button><button type="button" data-question="What is his tech stack?">Tech stack</button><button type="button" data-question="How do I contact Yousif?">Contact</button></div>
+        <form><label class="sr" for="question">Your question</label><input id="question" name="question" autocomplete="off" type="text" placeholder="Ask about a role or a skill…" maxlength="320" required><button type="submit">Send</button></form>
+        <p>Only answers from this site. Messages aren’t sent to a server.</p>
+      </div>
+      <noscript><p class="no-script">The chatbot needs JavaScript. You can still browse the work history below.</p></noscript>
+    </section>
   </section>
 
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="container">
-      <div class="row">
-        <h2 class="section__title">Professional <span class="text--blue">Experience</span></h2>
-        <p class="section__subtitle">A track record of innovation across leading technology companies</p>
-        
-        <div class="experience__list">
-          <!-- Wintrust Financial -->
-          <div class="experience__item">
-            <div class="experience__bubble"><img class="experience__logo" src="https://logo.clearbit.com/wintrust.com" alt="Wintrust Logo"></div>
-            <h3 class="experience__company">Wintrust Financial Corporation</h3>
-            <p class="experience__title">Robotic Process Automation Engineering Intern</p>
-            <p class="experience__duration">Rosemont, IL | May 2025 - Current</p>
-          </div>
-
-          <!-- E-fusion Solutions -->
-          <div class="experience__item">
-            <div class="experience__bubble"><img class="experience__logo" src="https://logo.clearbit.com/efusionsolutions.com" alt="E-fusion Solutions Logo"></div>
-            <h3 class="experience__company">E-fusion Solutions</h3>
-            <p class="experience__title">IT Analyst Intern</p>
-            <p class="experience__duration">Remote | Jan 2025 - May 2025</p>
-          </div>
-
-          <!-- Ocean Network Express -->
-          <div class="experience__item">
-            <div class="experience__bubble"><img class="experience__logo" src="https://logo.clearbit.com/one-line.com" alt="ONE Logo"></div>
-            <h3 class="experience__company">Ocean Network Express</h3>
-            <p class="experience__title">Software Engineering Intern</p>
-            <p class="experience__duration">Lombard, IL | May 2024 - Aug 2024</p>
-          </div>
-
-          <!-- Cognizant -->
-          <div class="experience__item">
-            <div class="experience__bubble"><img class="experience__logo" src="https://logo.clearbit.com/cognizant.com" alt="Cognizant Logo"></div>
-            <h3 class="experience__company">Cognizant</h3>
-            <p class="experience__title">Generative AI/Machine Learning Intern</p>
-            <p class="experience__duration">Remote | May 2024 - July 2024</p>
-          </div>
-        </div>
-      </div>
+  <section class="experience" id="experience" aria-labelledby="experience-title">
+    <div class="section-head"><div><p class="label">Career</p><h2 id="experience-title">Experience</h2></div><p>Four roles in AI, automation, and software engineering.</p></div>
+    <div class="jobs">
+      <article class="job" id="capgemini">
+        <span class="emblem cap" aria-hidden="true">CG</span>
+        <div><h3>Capgemini</h3><p class="role">Forward Deployed AI Engineer</p><p>Build conversational AI tools and deployment workflows with client teams.</p></div>
+        <span class="date">Feb 2026 – Present</span>
+      </article>
+      <article class="job" id="wintrust">
+        <span class="emblem bank" aria-hidden="true">W</span>
+        <div><h3>Wintrust Financial</h3><p class="role">RPA Software Engineering Intern</p><p>Built and deployed unattended banking automations with UiPath.</p></div>
+        <span class="date">May – Sep 2025</span>
+      </article>
+      <article class="job" id="ocean">
+        <span class="emblem ocean" aria-hidden="true">ONE</span>
+        <div><h3>Ocean Network Express</h3><p class="role">Software Engineering Intern</p><p>Built a scheduling tool that validates depot appointments against container records.</p></div>
+        <span class="date">May – Aug 2024</span>
+      </article>
+      <article class="job" id="cognizant">
+        <span class="emblem cog" aria-hidden="true">C</span>
+        <div><h3>Cognizant</h3><p class="role">Generative AI Extern</p><p>Benchmarked image-recognition models and prepared training data for BERT.</p></div>
+        <span class="date">May – Jul 2024</span>
+      </article>
     </div>
+    <div class="stack"><h3>Selected tools</h3><ul><li>Python</li><li>FastAPI</li><li>Google Cloud</li><li>Google ADK</li><li>Azure DevOps</li><li>UiPath</li><li>SQL</li></ul></div>
   </section>
 
-  <!-- PROGRAMMING LANGUAGES & TOOLS -->
-  <section id="languages">
-    <div class="container">
-      <div class="row">
-        <h2 class="section__title">
-          My Technical <span class="text--blue">Skills</span>
-        </h2>
-        <p class="section__subtitle">I specialize in a variety of programming languages and tools, enabling me to build comprehensive software solutions</p>
-        
-        <div class="skills-container">
-          <div class="skills-category">
-            <h3 class="skills-category__title">Frontend</h3>
-            <div class="language__list">
-              <!-- HTML -->
-              <div class="language">
-                <figure class="language__img--wrapper">
-                  <img src="./assets/html.png" alt="HTML Logo" class="language__img" />
-                </figure>
-                <span class="language__name">HTML</span>
-              </div>
-
-              <!-- CSS -->
-              <div class="language">
-                <figure class="language__img--wrapper">
-                  <img src="./assets/css.png" alt="CSS Logo" class="language__img" />
-                </figure>
-                <span class="language__name">CSS</span>
-              </div>
-
-              <!-- JavaScript -->
-              <div class="language">
-                <figure class="language__img--wrapper">
-                  <img src="./assets/javascript.png" alt="JavaScript Logo" class="language__img" />
-                </figure>
-                <span class="language__name">JavaScript</span>
-              </div>
-
-              <!-- TypeScript -->
-              <div class="language">
-                <figure class="language__img--wrapper">
-                  <img src="./assets/typescript.png" alt="TypeScript Logo" class="language__img" />
-                </figure>
-                <span class="language__name">TypeScript</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="skills-category">
-            <h3 class="skills-category__title">Backend & Mobile</h3>
-            <div class="language__list">
-              <!-- C++ -->
-              <div class="language">
-                <figure class="language__img--wrapper">
-                  <img src="./assets/cpp.png" alt="C++ Logo" class="language__img" />
-                </figure>
-                <span class="language__name">C++</span>
-              </div>
-
-              <!-- Python -->
-              <div class="language">
-                <figure class="language__img--wrapper">
-                  <img src="./assets/pythonbadge.png" alt="Python Logo" class="language__img" />
-                </figure>
-                <span class="language__name">Python</span>
-              </div>
-
-              <!-- Swift -->
-              <div class="language">
-                <figure class="language__img--wrapper">
-                  <img src="./assets/Swift.png" alt="Swift Logo" class="language__img" />
-                </figure>
-                <span class="language__name">Swift</span>
-              </div>
-
-              <!-- Java -->
-              <div class="language">
-                <figure class="language__img--wrapper">
-                  <img src="./assets/Java.png" alt="Java Logo" class="language__img" />
-                </figure>
-                <span class="language__name">Java</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="skills-category">
-            <h3 class="skills-category__title">Database & Tools</h3>
-            <div class="language__list">
-              <!-- MySQL -->
-              <div class="language">
-                <figure class="language__img--wrapper">
-                  <img src="./assets/MySql.png" alt="MySQL Logo" class="language__img" />
-                </figure>
-                <span class="language__name">MySQL</span>
-              </div>
-              
-              <!-- Git -->
-              <div class="language">
-                <figure class="language__img--wrapper">
-                  <img src="./assets/git.png" alt="Git Logo" class="language__img" />
-                </figure>
-                <span class="language__name">Git</span>
-              </div>
-              
-              <!-- Node.js -->
-              <div class="language">
-                <figure class="language__img--wrapper">
-                  <img src="./assets/nodejs.png" alt="Node.js Logo" class="language__img" />
-                </figure>
-                <span class="language__name">Node.js</span>
-              </div>
-              
-              <!-- React -->
-              <div class="language">
-                <figure class="language__img--wrapper">
-                  <img src="./assets/react.png" alt="React Logo" class="language__img" />
-                </figure>
-                <span class="language__name">React</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div><p class="label">Recruiting</p><h2 id="contact-title">Get in touch</h2></div>
+    <div class="links"><a class="button blue" href="mailto:hireyousifkhaleel@gmail.com">Email Yousif</a><a class="button outline" href="https://www.linkedin.com/in/ykhaleel/">LinkedIn</a><a class="button outline" href="https://github.com/ykhale">GitHub</a></div>
   </section>
-
-  <section id="projects">
-    <div class="container">
-      <div class="row">
-        <h2 class="section__title">
-          Featured <span class="text--blue">Projects</span>
-        </h2>
-        <p class="section__subtitle">Here are some of my recent projects that demonstrate my technical abilities and problem-solving skills</p>
-        
-        <ul class="project__list">
-          <!-- Ychat -->
-          <li class="project">
-            <div class="project__wrapper">
-              <img src="./assets/ychat.png" class="project__img" alt="Ychat" />
-              <div class="project__description">
-                <h3 class="project__description--title">Ychat</h3>
-                <h4 class="project__description--sub-title">
-                  React, JavaScript (ES6+), Socket.IO, HTML/CSS, Node.js, MongoDB
-                </h4>
-                <p class="project__description--para">
-                  YChat is a real-time messaging platform that transforms your online communication with an intuitive interface, dynamic chat rooms, and engaging features like live typing indicators and read receipts. 
-                  With an animated landing page, seamless dark/light mode, and effortless profile customization, YChat delivers an exceptional chat experience that brings people together like never before.
-                </p>
-                <div class="project__description--links">
-                  <a
-                    href="https://ychat.live"
-                    target="_blank"
-                    class="project__description--link"
-                    style="margin-right: 1rem;"
-                  >
-                    <i class="fas fa-link"></i> Ychat.live
-                  </a>
-                  <a
-                    href="https://github.com/ykhale/Ychat"
-                    target="_blank"
-                    class="project__description--link"
-                  >
-                    <i class="fab fa-github"></i> GitHub
-                  </a>
-                </div>
-              </div>
-            </div>
-          </li>
-          
-          <!-- Emergency Weather Reporter -->
-          <li class="project">
-            <div class="project__wrapper">
-              <img src="./assets/weather.png" class="project__img" alt="Emergency Weather Reporter" />
-              <div class="project__description">
-                <h3 class="project__description--title">Emergency Weather Reporter</h3>
-                <h4 class="project__description--sub-title">
-                  React, Node.js, Express, Weather API Integration
-                </h4>
-                <p class="project__description--para">
-                  Emergency Weather Reporter is a real-time weather alert system that provides instant notifications about severe weather events. The platform features location-specific alerts, comprehensive weather event details, and customizable notifications delivered directly to users' inboxes. Built with a focus on user safety and information accessibility.
-                </p>
-                <div class="project__description--links">
-                  <a
-                    href="https://www.emergencyweatherreporter.com/"
-                    target="_blank"
-                    class="project__description--link"
-                    style="margin-right: 1rem;"
-                  >
-                    <i class="fas fa-link"></i> Live Demo
-                  </a>
-                  <a
-                    href="https://github.com/ykhale/NWS"
-                    target="_blank"
-                    class="project__description--link"
-                  >
-                    <i class="fab fa-github"></i> GitHub
-                  </a>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li class="project">
-            <div class="project__wrapper">
-              <img src="./assets/repair.png" class="project__img" alt="iRepair Scheduler" />
-              <div class="project__description">
-                <h3 class="project__description--title">iRepair Scheduler</h3>
-                <h4 class="project__description--sub-title">Google Apps Script, Google Sheets, HTML, CSS</h4>
-                <p class="project__description--para">
-                  iRepair Scheduler is an innovative cloud-based appointment scheduling and inventory management system built for my personal cell phone repair business. Leveraging Google Apps Script and Google Sheets as a real-time backend.
-                <div class="project__description--links">
-                  <a href="https://script.google.com/macros/s/AKfycbwwFeuAwRvsauAsG4A_i4Rha0eAd6d3_p8kWQDUn_5vPsSTe4Ub2u1nk8CGMgmGETJckw/exec" target="_blank" class="project__description--link">
-                    <i class="fas fa-external-link-alt"></i> Live Booking
-                  </a>
-                  <a href="https://github.com/ykhale/irepair-scheduler" target="_blank" class="project__description--link">
-                    <i class="fab fa-github"></i> GitHub
-                  </a>
-                  <a href="https://script.google.com/macros/s/AKfycbwwFeuAwRvsauAsG4A_i4Rha0eAd6d3_p8kWQDUn_5vPsSTe4Ub2u1nk8CGMgmGETJckw/exec?page=cancel" target="_blank" class="project__description--link">
-                    <i class="fas fa-external-link-alt"></i> Cancel Appointment
-                  </a>
-                </div>
-              </div>
-            </div>
-          </li>
-          
-
-          <!-- Sudoku Solver -->
-          <li class="project">
-            <div class="project__wrapper">
-              <img src="./assets/loopit.png" class="project__img" alt="Sudoku Solver" />
-              <div class="project__description">
-                <h3 class="project__description--title">Sudoku Solver</h3>
-                <h4 class="project__description--sub-title">Python, Pygame</h4>
-                <p class="project__description--para">
-                  In this project I use Python and the backtracking algorithm to find a solution to any solvable Sudoku board.
-                  I also create a GUI to represent and play the game of Sudoku.
-                </p>
-                <div class="project__description--links">
-                  <a
-                    href="https://github.com/ykhale/sudoku"
-                    target="_blank"
-                    class="project__description--link"
-                  >
-                    <i class="fab fa-github"></i> GitHub
-                  </a>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <!-- iPhone Reminder App -->
-          <li class="project">
-            <div class="project__wrapper">
-              <img src="./assets/Iphone.png" class="project__img" alt="Reminder Application" />
-              <div class="project__description">
-                <h3 class="project__description--title">iPhone Reminder App</h3>
-                <h4 class="project__description--sub-title">Swift, SwiftUI</h4>
-                <p class="project__description--para">
-                  This project is a Swift and SwiftUI-built to-do list app for Apple devices, where users can create, view, and manage tasks.
-                  Tasks are neatly categorized under School, Work, Home, and Miscellaneous, each with customizable emojis and categories for quick identification.
-                  Users can also personalize their experience by changing background colors, categories, and emojis, making organization both functional and visually appealing.
-                </p>
-                <div class="project__description--links">
-                  <a
-                    href="https://github.com/ykhale/Reminders/blob/main/New%20APP/New%20APP/ContentView.swift"
-                    target="_blank"
-                    class="project__description--link"
-                  >
-                    <i class="fab fa-github"></i> GitHub
-                  </a>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <!-- Smart File Organizer -->
-          <li class="project">
-            <div class="project__wrapper">
-              <img src="./assets/sfo.png" class="project__img" alt="Smart File Organizer" />
-              <div class="project__description">
-                <h3 class="project__description--title">Smart File Organizer</h3>
-                <h4 class="project__description--sub-title">Python, Unix</h4>
-                <p class="project__description--para">
-                  This is a Python-based command-line utility for macOS that automates the organization of files by categorizing them into Documents, Images, Videos, Music, Archives, Scripts, and more.
-                  It leverages standard libraries like <strong>os</strong>, <strong>shutil</strong>, <strong>argparse</strong>, <strong>datetime</strong>, and <strong>logging</strong> to efficiently move files into organized subdirectories—optionally sorting them further by their creation date—ensuring a tidy and manageable workspace.
-                </p>
-                <div class="project__description--links">
-                  <a
-                    href="https://github.com/ykhale/Reminders/blob/main/New%20APP/New%20APP/ContentView.swift"
-                    target="_blank"
-                    class="project__description--link"
-                  >
-                    <i class="fab fa-github"></i> GitHub
-                  </a>
-                </div>
-              </div>
-            </div>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section id="flappy-game">
-    <div class="container">
-      <h2 class="section__title">While You're Here, Take a Break and Play Flappy Yousif!</h2>
-      <canvas id="flappyCanvas" width="640" height="480"></canvas>
-    </div>
-  </section>
-  
-  <section id="contact">
-    <div class="container">
-      <h2 class="section__title">Let's <span class="text--blue">Connect</span></h2>
-      <p class="section__subtitle">Interested in working together? I'd love to hear from you!</p>
-      
-      <div class="contact-container">
-        <div class="contact-info">
-          <div class="contact-method">
-            <i class="far fa-envelope contact-icon"></i>
-            <div>
-              <h3>Email</h3>
-              <a href="mailto:hireyousifkhaleel@gmail.com">hireyousifkhaleel@gmail.com</a>
-            </div>
-          </div>
-          <div class="contact-method">
-            <i class="fab fa-linkedin-in contact-icon"></i>
-            <div>
-              <h3>LinkedIn</h3>
-              <a href="https://www.linkedin.com/in/yousif-khaleel-810b5215a/" target="_blank">linkedin.com/in/yousif-khaleel</a>
-            </div>
-          </div>
-          <div class="contact-method">
-            <i class="fab fa-github contact-icon"></i>
-            <div>
-              <h3>GitHub</h3>
-              <a href="https://github.com/ykhale" target="_blank">github.com/ykhale</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="row footer__row">
-      <a href="#" class="footer__anchor">
-        <figure class="footer__logo">
-          <img src="./assets/logo.png" class="footer__logo--img" alt="Logo" />
-        </figure>
-        <span class="footer__logo--popper">
-          Top
-          <i class="fas fa-arrow-up"></i>
-        </span>
-      </a>
-      <div class="footer__social--list">
-        <a
-          href="https://github.com/ykhale"
-          target="_blank"
-          class="footer__social--link link__hover-effect link__hover-effect--white"
-        >
-          GitHub
-        </a>
-        <a
-          href="https://www.linkedin.com/in/yousif-khaleel-810b5215a/"
-          target="_blank"
-          class="footer__social--link link__hover-effect link__hover-effect--white"
-        >
-          LinkedIn
-        </a>
-        <a
-          href="https://ychat.live/"
-          target="_blank"
-          class="footer__social--link link__hover-effect link__hover-effect--white"
-        >
-          Ychat
-        </a>
-        <a
-          href="mailto:hireyousifkhaleel@gmail.com"
-          target="_blank"
-          class="footer__social--link link__hover-effect link__hover-effect--white"
-        >
-          Email
-        </a>
-        <a
-          href="./assets/Resume.pdf"
-          target="_blank"
-          class="footer__social--link link__hover-effect link__hover-effect--white"
-        >
-          Resume
-        </a>
-      </div>
-      <div class="footer__copyright">
-        Copyright © 2025 Yousif Khaleel
-      </div>
-    </div>
-  </footer>
-
-  <script src="flappy.js"></script>
-  <script src="script.js"></script>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Yousif Khaleel</span><a href="#main">Back to top</a></div></footer>
 </body>
 </html>
