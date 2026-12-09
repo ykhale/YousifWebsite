@@ -10,7 +10,8 @@
 <title>Yousif Khaleel · Forward Deployed AI Engineer</title>
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
-<script type="module" src="assistant.mjs"></script>
+<link rel="stylesheet" href="voice-guide.css">
+<script type="module" src="voice-guide.mjs"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -52,12 +53,26 @@
       </div>
     </div>
     <section class="chat" id="ask" aria-labelledby="chat-title">
-      <header class="chat-head"><div class="chat-title"><svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#e8eeff"/><path d="M9 12a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-6l-5 3v-3a3 3 0 0 1-2-3z" stroke="#2348bb" stroke-width="1.6"/><path d="M13 15h8m-8 3h5" stroke="#2348bb" stroke-width="1.6" stroke-linecap="round"/></svg><div><h2 id="chat-title">Ask about my work</h2><p>Portfolio chatbot</p></div></div><button type="button" class="reset" data-reset>Clear</button></header>
+      <header class="chat-head">
+        <div class="chat-title"><span class="voice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 10v4m4-7v10m5-14v18m5-14v10m4-7v4"/></svg></span><div><h2 id="chat-title">Recruiting Hotline</h2><p>Speak, type, or choose a number</p></div></div>
+        <button type="button" class="reset" data-reset aria-label="Reset conversation">Reset</button>
+      </header>
+      <div class="call-tools">
+        <button class="mic" type="button" data-mic aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M6 11a6 6 0 0 0 12 0m-6 6v4m-3 0h6"/></svg><span>Speak</span></button>
+        <button type="button" data-audio aria-pressed="false"><span data-audio-label>Spoken replies: off</span></button>
+        <button class="menu-play" type="button" data-menu>Repeat menu</button>
+      </div>
+      <p class="voice-status" role="status" id="voice-status">Ready. Choose a number or ask a question.</p>
       <div role="log" aria-label="Chat messages" aria-live="polite" aria-relevant="additions" class="transcript" tabindex="0"></div>
       <div class="chat-controls">
-        <div class="suggestions" aria-label="Suggested questions"><button type="button" data-question="What does he do at Capgemini?">Current role</button><button type="button" data-question="What is his tech stack?">Tech stack</button><button type="button" data-question="How do I contact Yousif?">Contact</button></div>
-        <form><label class="sr" for="question">Your question</label><input id="question" name="question" autocomplete="off" type="text" placeholder="Ask about a role or a skill…" maxlength="320" required><button type="submit">Send</button></form>
-        <p>Only answers from this site. Messages aren’t sent to a server.</p>
+        <div class="dial" role="group" aria-label="Recruiting menu">
+          <button type="button" data-choice="1"><strong>1</strong><span>Current work</span></button>
+          <button type="button" data-choice="2"><strong>2</strong><span>Past roles</span></button>
+          <button type="button" data-choice="3"><strong>3</strong><span>Tools &amp; projects</span></button>
+          <button type="button" data-choice="4"><strong>4</strong><span>Contact</span></button>
+        </div>
+        <form><label class="sr" for="question">Your question</label><input id="question" name="question" autocomplete="off" type="text" placeholder="E.g., What did he build at Capgemini?" maxlength="320" required><button type="submit">Send</button></form>
+        <p class="voice-note">Typed chat runs on this page. If you use the mic, your browser may send audio to its speech recognition provider.</p>
       </div>
       <noscript><p class="no-script">The chatbot needs JavaScript. You can still browse the work history below.</p></noscript>
     </section>
