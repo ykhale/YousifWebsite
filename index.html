@@ -2,114 +2,253 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Yousif Khaleel, Forward Deployed AI Engineer. Work history and recruiting contact.">
-<meta name="theme-color" content="#f7f8fc">
-<meta property="og:title" content="Yousif Khaleel · Forward Deployed AI Engineer">
-<meta property="og:description" content="Work history, a portfolio chatbot, and recruiting contact.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Yousif Khaleel · Forward Deployed AI Engineer</title>
-<link rel="icon" href="mark.svg" type="image/svg+xml">
+<meta name="theme-color" content="#06080e">
+<meta name="description" content="I'm Yousif Khaleel, a Forward Deployed AI Engineer at Capgemini. Try interactive demos of my work in AI, cloud deployment and automation.">
+<meta property="og:title" content="Yousif Khaleel · Forward Deployed AI Engineer">
+<meta property="og:description" content="Explore my work through interactive demos, a voice guide and a 3D particle studio.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="voice-guide.css">
-<script type="module" src="voice-guide.mjs"></script>
+<link rel="stylesheet" href="panels.css">
+<script type="module" src="app.mjs"></script>
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
-  <div class="wrap topbar">
-    <a href="#main" class="wordmark" aria-label="Yousif Khaleel, home"><img src="mark.svg" alt="" width="36" height="36"><span>Yousif Khaleel</span></a>
-    <nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#ask">Ask about my work</a></nav>
-    <a href="mailto:hireyousifkhaleel@gmail.com" class="button outline">Get in touch</a>
+<header class="mast">
+  <div class="wrap mast-in">
+    <a class="logo" href="#top" aria-label="Yousif Khaleel home"><img src="mark.svg" alt="" width="53" height="40"></a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <button data-open="studio">Playground</button>
+    </nav>
+    <div class="tools">
+      <button class="sound round" data-sound aria-label="Enable ambient sound" aria-pressed="false" title="Enable ambient sound">
+        <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      </button>
+      <a href="#contact" class="btn top-cta"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#mail"/></svg> Get in touch</a>
+      <button class="round menu" aria-label="Open navigation" data-open="commands"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#menu"/></svg></button>
+    </div>
   </div>
 </header>
-
-<main class="wrap" id="main">
-  <section class="intro-grid" aria-label="Introduction and portfolio chatbot">
+<main id="main">
+<section class="hero" aria-labelledby="name">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
     <div class="intro">
-      <svg class="hero-art" aria-hidden="true" viewBox="0 0 620 220" preserveAspectRatio="xMidYMax slice">
-        <defs>
-          <pattern id="dot-grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".75" fill="#eef1ff" opacity=".5"/></pattern>
-          <linearGradient id="line-fade"><stop stop-color="#c8d7ff" stop-opacity=".04"/><stop offset=".55" stop-color="#c8d7ff" stop-opacity=".56"/><stop offset="1" stop-color="#edf3ff" stop-opacity=".88"/></linearGradient>
-        </defs>
-        <path d="M290 10H620V220H290Z" fill="url(#dot-grid)" opacity=".6"/>
-        <g fill="none" stroke="url(#line-fade)">
-          <path d="M29 258C185 258 287 174 370 136s166-41 262-12"/>
-          <path d="M54 270c141 0 243-65 331-105s164-49 244-27"/>
-          <path d="M89 277c144-10 209-39 303-83s165-53 240-40"/>
-          <path d="M124 279c128-10 199-27 286-56s160-61 219-53"/>
-          <path d="M21 238c134 6 250-84 337-132s166-41 274 3"/>
-          <path d="M9 222c147 6 242-96 338-146s182-33 287 18"/>
-          <path d="M-1 204c149 6 247-108 338-160s188-26 296 34"/>
-          <path d="M-5 183c144 14 243-119 332-167s198-14 310 46"/>
-        </g>
-        <circle cx="466" cy="112" r="5" fill="#fff"/><circle cx="466" cy="112" r="11" fill="none" stroke="#e1edff" opacity=".6"/>
-        <circle cx="343" cy="78" r="3" fill="#e1edff" opacity=".8"/><circle cx="540" cy="151" r="3" fill="#e1edff" opacity=".8"/>
-      </svg>
-      <div class="intro-inner">
-        <div class="identity"><span class="headshot"><img src="headshot.jpg" width="707" height="1536" alt="Yousif Khaleel" fetchpriority="high"></span><p class="label"><span></span> Forward Deployed AI Engineer</p></div>
-        <h1>Yousif<br>Khaleel</h1>
-        <p class="tagline">Client-facing AI engineering,<br class="desktop-break"> from requirements to production.</p>
-        <div class="links"><a class="button white" href="#experience">View experience</a><a class="button ghost" href="https://www.linkedin.com/in/ykhaleel/">LinkedIn</a></div>
+      <div class="hello"><span class="avatar"><img src="headshot.jpg" width="707" height="1536" alt="Yousif Khaleel" fetchpriority="high"></span>Hi, I’m</div>
+      <h1 id="name">Yousif Khaleel<span>.</span></h1>
+      <p class="role">Forward Deployed AI Engineer</p>
+      <p class="lead">At <strong>Capgemini</strong>, I build AI agents that let teams query their business data in plain English.</p>
+      <div class="actions">
+        <a class="btn primary" href="#work"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#grid"/></svg> Explore work</a>
+        <button class="btn secondary" data-open="guide"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#wave"/></svg> Ask about me</button>
+      </div>
+      <div class="social">
+        <a href="https://github.com/ykhale" rel="me"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#github"/></svg> GitHub</a>
+        <a href="https://www.linkedin.com/in/ykhaleel/" rel="me"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#linkedin"/></svg> LinkedIn</a>
+        <a href="resume.html" target="_blank" rel="noopener"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#file"/></svg> Résumé</a>
       </div>
     </div>
-    <section class="chat" id="ask" aria-labelledby="chat-title">
-      <header class="chat-head">
-        <div class="chat-title"><span class="voice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 10v4m4-7v10m5-14v18m5-14v10m4-7v4"/></svg></span><div><h2 id="chat-title">Recruiting Hotline</h2><p>Speak, type, or choose a number</p></div></div>
-        <button type="button" class="reset" data-reset aria-label="Reset conversation">Reset</button>
-      </header>
-      <div class="call-tools">
-        <button class="mic" type="button" data-mic aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M6 11a6 6 0 0 0 12 0m-6 6v4m-3 0h6"/></svg><span>Speak</span></button>
-        <button type="button" data-audio aria-pressed="false"><span data-audio-label>Spoken replies: off</span></button>
-        <button class="menu-play" type="button" data-menu>Repeat menu</button>
-      </div>
-      <p class="voice-status" role="status" id="voice-status">Ready. Choose a number or ask a question.</p>
-      <div role="log" aria-label="Chat messages" aria-live="polite" aria-relevant="additions" class="transcript" tabindex="0"></div>
-      <div class="chat-controls">
-        <div class="dial" role="group" aria-label="Recruiting menu">
-          <button type="button" data-choice="1"><strong>1</strong><span>Current work</span></button>
-          <button type="button" data-choice="2"><strong>2</strong><span>Past roles</span></button>
-          <button type="button" data-choice="3"><strong>3</strong><span>Tools &amp; projects</span></button>
-          <button type="button" data-choice="4"><strong>4</strong><span>Contact</span></button>
+    <div class="art">
+      <div id="stage">
+        <div class="art-box">
+          <canvas id="sculpture" width="840" height="840" role="button" tabindex="0" aria-label="Particle sculpture. Drag to rotate, or press Enter to change shape."></canvas>
         </div>
-        <form><label class="sr" for="question">Your question</label><input id="question" name="question" autocomplete="off" type="text" placeholder="E.g., What did he build at Capgemini?" maxlength="320" required><button type="submit">Send</button></form>
-        <p class="voice-note">Typed chat runs on this page. If you use the mic, your browser may send audio to its speech recognition provider.</p>
+        <div class="art-controls">
+          <button class="subtle" data-open="studio"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#expand"/></svg> <span>Open studio</span></button>
+          <span class="divider"></span>
+          <button class="subtle" data-pause title="Pause motion" aria-label="Pause motion"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#pause"/></svg></button>
+        </div>
       </div>
-      <noscript><p class="no-script">The chatbot needs JavaScript. You can still browse the work history below.</p></noscript>
-    </section>
-  </section>
-
-  <section class="experience" id="experience" aria-labelledby="experience-title">
-    <div class="section-head"><div><p class="label">Career</p><h2 id="experience-title">Experience</h2></div><p>Four roles in AI, automation, and software engineering.</p></div>
-    <div class="jobs">
-      <article class="job" id="capgemini">
-        <span class="emblem cap" aria-hidden="true">CG</span>
-        <div><h3>Capgemini</h3><p class="role">Forward Deployed AI Engineer</p><p>Build conversational AI tools and deployment workflows with client teams.</p></div>
-        <span class="date">Feb 2026 – Present</span>
-      </article>
-      <article class="job" id="wintrust">
-        <span class="emblem bank" aria-hidden="true">W</span>
-        <div><h3>Wintrust Financial</h3><p class="role">RPA Software Engineering Intern</p><p>Built and deployed unattended banking automations with UiPath.</p></div>
-        <span class="date">May – Sep 2025</span>
-      </article>
-      <article class="job" id="ocean">
-        <span class="emblem ocean" aria-hidden="true">ONE</span>
-        <div><h3>Ocean Network Express</h3><p class="role">Software Engineering Intern</p><p>Built a scheduling tool that validates depot appointments against container records.</p></div>
-        <span class="date">May – Aug 2024</span>
-      </article>
-      <article class="job" id="cognizant">
-        <span class="emblem cog" aria-hidden="true">C</span>
-        <div><h3>Cognizant</h3><p class="role">Generative AI Extern</p><p>Benchmarked image-recognition models and prepared training data for BERT.</p></div>
-        <span class="date">May – Jul 2024</span>
-      </article>
     </div>
-    <div class="stack"><h3>Selected tools</h3><ul><li>Python</li><li>FastAPI</li><li>Google Cloud</li><li>Google ADK</li><li>Azure DevOps</li><li>UiPath</li><li>SQL</li></ul></div>
-  </section>
-
-  <section class="contact" id="contact" aria-labelledby="contact-title">
-    <div><p class="label">Recruiting</p><h2 id="contact-title">Get in touch</h2></div>
-    <div class="links"><a class="button blue" href="mailto:hireyousifkhaleel@gmail.com">Email Yousif</a><a class="button outline" href="https://www.linkedin.com/in/ykhaleel/">LinkedIn</a><a class="button outline" href="https://github.com/ykhale">GitHub</a></div>
-  </section>
+  </div>
+</section>
+<section class="wrap section work" id="work">
+  <div class="split heading">
+    <h2>Selected work<span>.</span></h2>
+    <div role="group" aria-label="Project layout" class="segments switch">
+      <button data-view="grid" aria-pressed="true" aria-label="Grid view" title="Grid view"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#grid"/></svg></button>
+      <button data-view="list" aria-pressed="false" aria-label="List view" title="List view"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#list"/></svg></button>
+    </div>
+  </div>
+  <div class="cards" id="cases">
+    <a class="project" href="#agents" data-case="agents">
+      <div class="cover"><img src="agents.svg" width="640" height="385" alt=""></div>
+      <div class="card-body">
+        <span class="org">Capgemini</span>
+        <h3>Conversational analytics</h3>
+        <p>Ask a question in plain English, then refine the answer without starting over.</p>
+        <span class="run"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#play"/></svg> Try demo</span>
+      </div>
+    </a>
+    <a class="project" href="#pipeline" data-case="pipeline">
+      <div class="cover"><img src="pipeline.svg" width="640" height="385" alt=""></div>
+      <div class="card-body">
+        <span class="org">Capgemini</span>
+        <h3>Agent release pipeline</h3>
+        <p>Follow an agent from a build artifact to a running service on Google Cloud.</p>
+        <span class="run"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#play"/></svg> Try demo</span>
+      </div>
+    </a>
+    <a class="project" href="#depot" data-case="depot">
+      <div class="cover"><img src="depot.svg" width="640" height="385" alt=""></div>
+      <div class="card-body">
+        <span class="org">Ocean Network Express</span>
+        <h3>Depot scheduling</h3>
+        <p>Find a time slot that fits both the container and the rules of the depot.</p>
+        <span class="run"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#play"/></svg> Try demo</span>
+      </div>
+    </a>
+  </div>
+</section>
+<section class="wrap section" id="experience">
+  <h2>Experience<span>.</span></h2>
+  <div class="roles">
+    <details id="capgemini" open>
+      <summary><span class="job">Capgemini</span><span class="position">Forward Deployed AI Engineer</span><span class="date">Feb 2026 – Present</span><svg aria-hidden="true" class="icon"><use href="glyphs.svg#plus"/></svg></summary>
+      <div class="story">
+        <p>I work with client teams to connect AI agents to business data. I helped build a FastAPI runtime that checks requests, manages sessions and routes questions to Looker. I also owned the release workflow for deploying agents to Google Cloud Run.</p>
+        <div class="tags"><span>Google ADK</span><span>Python</span><span>FastAPI</span><span>Looker</span><span>Azure DevOps</span></div>
+      </div>
+    </details>
+    <details id="wintrust">
+      <summary><span class="job">Wintrust Financial</span><span class="position">RPA Software Engineering Intern</span><span class="date">May – Sep 2025</span><svg aria-hidden="true" class="icon"><use href="glyphs.svg#plus"/></svg></summary>
+      <div class="story">
+        <p>I built unattended automations for banking operations. I mapped the manual steps, documented the design and scheduled the finished workflows in UiPath Orchestrator so they could run without a person at the keyboard.</p>
+        <div class="tags"><span>UiPath Studio</span><span>Orchestrator</span><span>VB.NET</span></div>
+      </div>
+    </details>
+    <details id="ocean">
+      <summary><span class="job">Ocean Network Express</span><span class="position">Software Engineering Intern</span><span class="date">May – Aug 2024</span><svg aria-hidden="true" class="icon"><use href="glyphs.svg#plus"/></svg></summary>
+      <div class="story">
+        <p>I built a depot booking app that checks a container against facility rules before confirming an appointment. I added cancellation and rejection emails, then trained the people who would use the app.</p>
+        <div class="tags"><span>JavaScript</span><span>Google Apps Script</span><span>HTML &amp; CSS</span></div>
+      </div>
+    </details>
+    <details id="cognizant">
+      <summary><span class="job">Cognizant</span><span class="position">Generative AI Extern</span><span class="date">May – Jul 2024</span><svg aria-hidden="true" class="icon"><use href="glyphs.svg#plus"/></svg></summary>
+      <div class="story">
+        <p>I benchmarked convolutional neural networks on image recognition tasks. For a separate language task, I prepared text data and fine-tuned BERT with PyTorch and Hugging Face.</p>
+        <div class="tags"><span>Python</span><span>PyTorch</span><span>Hugging Face</span></div>
+      </div>
+    </details>
+  </div>
+</section>
+<section class="wrap section about" id="about">
+  <div class="portrait"><img src="headshot.jpg" alt="Portrait of Yousif Khaleel" width="707" height="1536" loading="lazy"></div>
+  <div class="bio">
+    <h2>About me<span>.</span></h2>
+    <p>Before I worked on AI agents, I built a booking system for shipping containers. A time slot could be wide open and still be wrong for a driver because the depot couldn’t take that size of container.</p>
+    <p>That’s the part of engineering I keep coming back to. I like sitting down with the people doing the work, finding the rule I missed and building it into the software.</p>
+    <p>On my own time, I’ve built a real-time chat app with React and Socket.IO, a weather map for NOAA alerts and the <button class="text-link" data-open="studio">particle studio</button> on this site.</p>
+    <div class="degree"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#school"/></svg> <div><strong>Elmhurst University</strong><span>B.S. in Computer Science · Mathematics minor</span></div></div>
+  </div>
+</section>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let’s talk<span>.</span></h2>
+    <div class="email"><a href="mailto:hireyousifkhaleel@gmail.com">hireyousifkhaleel@gmail.com</a><button class="round" data-copy="email" title="Copy email address" aria-label="Copy email address"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#copy"/></svg></button></div>
+    <div class="actions">
+      <a class="btn primary" href="mailto:hireyousifkhaleel@gmail.com"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#mail"/></svg> Email me</a>
+      <a class="btn secondary" href="https://www.linkedin.com/in/ykhaleel/"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#linkedin"/></svg> LinkedIn</a>
+    </div>
+  </div>
+</section>
 </main>
-<footer><div class="wrap foot"><span>© 2026 Yousif Khaleel</span><a href="#main">Back to top</a></div></footer>
+<footer class="wrap split">
+  <span>© 2026 Yousif Khaleel</span>
+  <button data-open="commands" class="shortcut">Quick menu <kbd>Ctrl K</kbd></button>
+  <a href="#top">Back to top</a>
+</footer>
+
+<dialog class="modal" id="case" aria-labelledby="case-title">
+  <div class="modal-head split">
+    <div><span class="org" id="case-org"></span><h2 id="case-title"></h2></div>
+    <button class="round" aria-label="Close project" data-close><svg aria-hidden="true" class="icon"><use href="glyphs.svg#close"/></svg></button>
+  </div>
+  <div class="case-bar split">
+    <div class="segments" role="group" aria-label="Project content">
+      <button data-panel="demo" aria-pressed="true"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#play"/></svg> Demo</button>
+      <button data-panel="flow" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="glyphs.svg#layers"/></svg> Trace</button>
+      <button data-panel="story" aria-pressed="false"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#file"/></svg> Case study</button>
+    </div>
+    <button class="subtle" aria-label="Copy project link" title="Copy project link" data-copy="case"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#link"/></svg> <span>Copy link</span></button>
+  </div>
+  <div id="demo"></div><div id="flow" hidden></div><div id="story" hidden></div>
+  <div class="modal-foot split">
+    <span class="fine">Interactive example with fictional data</span>
+    <button class="subtle" data-next>Next project</button>
+  </div>
+</dialog>
+<dialog class="modal" id="guide" aria-labelledby="guide-title">
+  <div class="modal-head split">
+    <div class="guide-title"><div class="bubble-icon"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#wave"/></svg></div><div><h2 id="guide-title">Ask about me</h2><span class="fine">Recruiting hotline</span></div></div>
+    <div class="tools">
+      <button class="round" title="Reset conversation" aria-label="Reset conversation" data-reset><svg aria-hidden="true" class="icon"><use href="glyphs.svg#refresh"/></svg></button>
+      <button class="round" aria-label="Close guide" data-close><svg aria-hidden="true" class="icon"><use href="glyphs.svg#close"/></svg></button>
+    </div>
+  </div>
+  <div class="transcript" role="log" aria-label="Conversation" aria-live="polite" tabindex="0"></div>
+  <div class="compose">
+    <div class="suggestions" aria-label="Suggested topics">
+      <button data-question="1"><kbd>1</kbd>Current work</button>
+      <button data-question="2"><kbd>2</kbd>Past roles</button>
+      <button data-question="3"><kbd>3</kbd>Projects</button>
+      <button data-question="4"><kbd>4</kbd>Contact</button>
+    </div>
+    <form id="ask">
+      <input aria-label="Your question" placeholder="Ask about a skill or project…" maxlength="320" autocomplete="off" required>
+      <button class="round" type="button" id="mic" aria-label="Speak a question" title="Speak a question"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#mic"/></svg></button>
+      <button class="btn primary mini">Send</button>
+    </form>
+    <div class="voice-row split">
+      <button class="subtle" type="button" id="voice" aria-pressed="false"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#mute"/></svg> Spoken replies off</button>
+      <button class="subtle" type="button" id="repeat">Repeat menu</button>
+    </div>
+    <p class="fine" id="speech-notice">Typed chat stays on this page. Your browser may send audio to its speech provider when you use the mic.</p>
+    <p id="speech-status" role="status"></p>
+  </div>
+</dialog>
+<dialog class="modal" id="studio" aria-labelledby="studio-title">
+  <div class="modal-head split">
+    <h2 id="studio-title">Particle studio</h2>
+    <div class="tools">
+      <button class="round" data-sound aria-label="Enable ambient sound" aria-pressed="false" title="Enable ambient sound"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#wave"/></svg></button>
+      <button class="round" data-close aria-label="Close studio"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#close"/></svg></button>
+    </div>
+  </div>
+  <div class="studio-grid">
+    <div id="viewport"></div>
+    <div class="studio-controls">
+      <p class="fine">Drag to rotate. Tap the sculpture to cycle through shapes.</p>
+      <div class="setting"><h3>Shape</h3><div id="shapes"></div></div>
+      <label id="type-setting" hidden>Text <input type="text" id="initials" value="YK" placeholder="YK" autocomplete="off" spellcheck="false" maxlength="6" aria-label="Text, up to six characters"></label>
+      <div class="setting"><h3>Palette</h3><div id="palettes"></div></div>
+      <label for="speed" class="split">Speed <output for="speed">1×</output></label>
+      <input id="speed" type="range" min="0.1" max="3" step="0.1" value="1">
+      <label for="spread" class="split">Dispersion <output for="spread">0%</output></label>
+      <input id="spread" type="range" min="0" max="100" value="0">
+      <div class="split">
+        <button data-random class="subtle"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#dice"/></svg> Shuffle</button>
+        <button data-restore class="subtle"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#refresh"/></svg> Reset</button>
+      </div>
+      <div class="setting"><h3>Wallpaper</h3>
+        <div class="segments" role="group" aria-label="Wallpaper format">
+          <button data-size="wide" aria-pressed="true">Desktop</button><button data-size="tall" aria-pressed="false">Phone</button>
+        </div>
+      </div>
+      <button class="btn primary" data-save><svg aria-hidden="true" class="icon"><use href="glyphs.svg#photo"/></svg> Save PNG</button>
+    </div>
+  </div>
+</dialog>
+<dialog class="modal" id="commands" aria-label="Quick menu">
+  <div class="modal-head split"><svg aria-hidden="true" class="icon"><use href="glyphs.svg#search"/></svg><input type="search" aria-label="Find a page or action" placeholder="Find a page or action…" autofocus><button class="round" aria-label="Close menu" data-close><svg aria-hidden="true" class="icon"><use href="glyphs.svg#close"/></svg></button></div>
+  <div class="results"></div>
+</dialog>
+<div class="toast" role="status"></div>
 </body>
 </html>
